@@ -8,4 +8,4 @@ For help setting up your study, see the Admin Guides. For information on conduct
 
 [Supervisor Guide](#) (PDF)
 
-[Enumerator Guide](#) (PDF)
+[Enumerator Guide](https://docs.google.com/presentation/d/1ugasVw8cHFehStP6eOZs0TyWf_kY7vdjfx6rKPf7yqs/edit?usp=sharing) (PDF)
