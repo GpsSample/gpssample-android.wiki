@@ -4,7 +4,7 @@ For help setting up your study, see the Admin Guides. For information on conduct
 
 ## English
 
-[Admin Guide](https://docs.google.com/presentation/d/1vgq2WKG4T-2QFtmuCU674e-xuzbuAWF5Pfk-l8ZZNcM/edit?usp=sharing) (PDF)
+[Admin Guide](./User%20Guides/Admin%20Guide.pdf) (PDF)
 
 [Supervisor Guide](https://docs.google.com/presentation/d/1TafSykqQwANNjcISdBI-ukrwMJ0wbh6InTLxmcEgPzg/edit?usp=sharing) (PDF)
 
